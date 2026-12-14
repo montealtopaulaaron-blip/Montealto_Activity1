@@ -1,0 +1,10 @@
+{
+  "description": "A café website that introduces the business, showcases its menu and photos, and helps visitors find contact details and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
